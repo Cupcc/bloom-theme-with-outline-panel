@@ -1,0 +1,6 @@
+--- index.html
++++ index.html
+@@
+-	<script src="./appsrc/main.js" aria-hidden="true" defer></script>
++	<script src="./appsrc/main.js" aria-hidden="true" defer></script>
++	<script src="./appsrc/right-outline.js" aria-hidden="true" defer></script>
